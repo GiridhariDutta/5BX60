@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>5BX60 | Fueling Ageless Energy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffb68c",
+                        "secondary": "#ffb68c",
+                        "surface-container-high": "#222a3d",
+                        "primary-container": "#3cbec7",
+                        "tertiary": "#c3c4ff",
+                        "surface": "#0b1326",
+                        "inverse-primary": "#00696f",
+                        "secondary-container": "#bd5700",
+                        "tertiary-container": "#a3a5ff",
+                        "on-tertiary-fixed-variant": "#2f2ebe",
+                        "on-primary-fixed": "#002022",
+                        "inverse-surface": "#dae2fd",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed": "#07006c",
+                        "on-tertiary": "#1000a9",
+                        "surface-bright": "#31394d",
+                        "surface-container": "#171f33",
+                        "on-tertiary-container": "#2825b9",
+                        "background": "#0b1326",
+                        "on-primary": "#00363a",
+                        "on-secondary-container": "#fffbff",
+                        "tertiary-fixed": "#e1e0ff",
+                        "surface-container-low": "#131b2e",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-secondary-fixed": "#321200",
+                        "surface-tint": "#5cd8e1",
+                        "surface-container-lowest": "#060e20",
+                        "on-surface": "#dae2fd",
+                        "error": "#ffb4ab",
+                        "on-error": "#690005",
+                        "on-secondary-fixed-variant": "#753400",
+                        "primary": "#5fdae3",
+                        "primary-fixed-dim": "#5cd8e1",
+                        "on-background": "#dae2fd",
+                        "tertiary-fixed-dim": "#c0c1ff",
+                        "on-primary-fixed-variant": "#004f54",
+                        "inverse-on-surface": "#283044",
+                        "on-secondary": "#532200",
+                        "on-surface-variant": "#bcc9ca",
+                        "outline-variant": "#3d494a",
+                        "on-error-container": "#ffdad6",
+                        "surface-variant": "#2d3449",
+                        "on-primary-container": "#00494d",
+                        "surface-dim": "#0b1326",
+                        "primary-fixed": "#7cf4fe",
+                        "surface-container-highest": "#2d3449",
+                        "outline": "#869394"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "stack-lg": "32px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px",
+                        "stack-xl": "64px",
+                        "gutter": "16px",
+                        "container-margin": "24px"
+                    },
+                    "fontFamily": {
+                        "label-lg": ["Outfit"],
+                        "body-md": ["Outfit"],
+                        "body-lg": ["Outfit"],
+                        "headline-xl": ["Outfit"],
+                        "headline-lg": ["Outfit"],
+                        "label-md": ["Outfit"],
+                        "headline-lg-mobile": ["Outfit"],
+                        "headline-md": ["Outfit"]
+                    },
+                    "fontSize": {
+                        "label-lg": ["16px", {"lineHeight": "24px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "400"}],
+                        "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #0b1326;
+            color: #dae2fd;
+            font-family: 'Outfit', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(16px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .primary-gradient {
+            background: linear-gradient(135deg, #3cbec7 0%, #00696f 100%);
+        }
+
+        .cyan-glow {
+            box-shadow: 0 0 15px rgba(60, 190, 199, 0.3);
+        }
+
+        .inner-glow-border {
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+        }
+        .device-mockup {
+            width: 375px;
+            height: 812px;
+            border: 12px solid #2d3449;
+            border-radius: 40px;
+            position: relative;
+            background: #0b1326;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5), inset 0 0 0 2px #444;
+            overflow: hidden;
+        }
+        .device-notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 25px;
+            background: #2d3449;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+            z-index: 50;
+        }
+        body.modal-open {
+            overflow: hidden;
+        }
+
+        .hover-glow:hover {
+            box-shadow: 0 0 20px rgba(95, 218, 227, 0.2);
+            border-color: rgba(95, 218, 227, 0.4);
+            transform: translateY(-4px);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-md border-b border-white/10 shadow-sm">
+<div class="flex justify-between items-center px-container-margin py-4 max-w-[1200px] mx-auto w-full">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md font-bold text-primary">5BX60</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-lg text-label-lg transition-colors duration-200" href="#">Workouts</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200" href="#">Nutrition</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200" href="#">Community</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors duration-200" href="#">Pricing</a>
+</div>
+<div class="flex items-center gap-4">
+<button onclick="openAppDemo()" class="inline-flex items-center primary-gradient text-surface font-label-lg text-label-lg px-6 py-2 rounded-lg font-bold hover:scale-105 active:scale-95 transition-all duration-200 cyan-glow">
+                    View App Demo
+                </button>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center overflow-hidden px-container-margin">
+<!-- Animated Background Placeholder -->
+<div class="absolute inset-0 z-0">
+
+</div>
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-stack-xl relative z-10 w-full">
+<div class="flex flex-col justify-center gap-stack-md order-2 md:order-1">
+<div>
+<div class="flex items-center gap-3 mb-4">
+    <div class="w-12 h-[2px] bg-primary"></div>
+    <span class="text-primary font-label-md text-label-md uppercase tracking-widest font-bold">The Aging Strong System</span>
+</div>
+</div>
+<h1 class="font-headline-xl text-[40px] md:text-headline-xl text-on-surface leading-tight">
+                        5 Exercises. <br/>
+<span class="text-primary">11 Minutes a Day.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Rediscover your vitality with five foundational exercises in just 11 minutes a day. Follow a clear, guided path to start at your own pace and progress safely.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 mt-stack-md">
+<button onclick="openAppDemo()" class="primary-gradient text-surface font-label-lg text-label-lg px-8 py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:scale-105 transition-transform cyan-glow">
+                            Start Your 11 Minutes
+                        </button>
+<button class="border border-outline-variant/50 text-on-surface font-label-lg text-label-lg px-8 py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-weight="fill">play_circle</span>
+                            Watch Video
+                        </button>
+</div>
+</div>
+<div class="relative order-1 md:order-2 flex justify-center items-center">
+<div class="relative w-full aspect-square md:aspect-auto md:h-[600px] rounded-3xl overflow-hidden glass-card p-2">
+<img class="w-full h-full object-cover rounded-2xl" data-alt="A portrait of a vibrant, fit older man in a bright, modern glass-walled exercise studio at sunrise. He is smiling while performing a gentle side stretch, wearing high-quality grey activewear. The lighting is warm and golden, casting long shadows across a polished wood floor. The overall aesthetic is premium, high-contrast, and energetic, focusing on ageless vitality and health." src="hero_image.png"/>
+<!-- Metric Chips -->
+<div class="absolute top-8 right-8 glass-card rounded-full px-4 py-2 flex items-center gap-2 border border-primary/20">
+<span class="material-symbols-outlined text-primary text-[20px]">favorite</span>
+<span class="font-label-lg text-label-lg text-on-surface">115 BPM</span>
+</div>
+<div class="absolute bottom-8 left-8 glass-card rounded-full px-4 py-2 flex items-center gap-2 border border-secondary/20">
+<span class="material-symbols-outlined text-secondary text-[20px]">timer</span>
+<span class="font-label-lg text-label-lg text-on-surface">11:00 MINS</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-stack-xl px-container-margin bg-surface-container-lowest">
+<div class="max-w-[1200px] mx-auto">
+<div class="text-center mb-stack-xl">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-4">The Core Philosophy</h2>
+<div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+<!-- Feature Card 1 -->
+<div class="glass-card p-stack-lg rounded-2xl transition-all duration-300 hover-glow group border border-transparent">
+<div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary text-[32px]">looks_5</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">5 Core Exercises</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Master five foundational movements designed specifically to unlock joints and build strength for the active 60+ body.
+                        </p>
+</div>
+<!-- Feature Card 2 -->
+<div class="glass-card p-stack-lg rounded-2xl transition-all duration-300 hover-glow group border border-transparent">
+<div class="w-14 h-14 rounded-xl bg-secondary/10 flex items-center justify-center mb-6 group-hover:bg-secondary/20 transition-colors">
+<span class="material-symbols-outlined text-secondary text-[32px]">timer</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">11 Minutes a Day</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Achieve maximum physical vitality with minimal time commitment. No equipment needed, right from the comfort of your home.
+                        </p>
+</div>
+<!-- Feature Card 3 -->
+<div class="glass-card p-stack-lg rounded-2xl transition-all duration-300 hover-glow group border border-transparent">
+<div class="w-14 h-14 rounded-xl bg-tertiary/10 flex items-center justify-center mb-6 group-hover:bg-tertiary/20 transition-colors">
+<span class="material-symbols-outlined text-tertiary text-[32px]">trending_up</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-4">Clear Progression</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Start at your current fitness level and follow a clearly mapped path to track your growth safely and systematically.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats/Social Proof Section (Asymmetric Bento) -->
+<section class="py-stack-xl px-container-margin">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter h-auto">
+<div class="md:col-span-2 glass-card rounded-2xl p-stack-lg flex flex-col justify-end min-h-[300px] relative overflow-hidden group">
+<div class="absolute inset-0 opacity-20 group-hover:opacity-30 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="A macro shot of vibrant energy flowing through human muscle fibers, rendered in shades of neon cyan and deep blue. The image represents metabolic boost and cellular energy, with a high-end medical-tech aesthetic that feels futuristic and invigorating." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCim07fzu3IfRrodu62EbxHuwcjIap09XvOG7fs-ANxPKk0EJB59IJitbFYIZE3KWPESakc9x6rcaCsUCaLUgehDDHrDqBD9MmyDLodIkAj1Y__4uTOGJF_FeB80Kw19e9P5OG-Quk2Xot140KIhHk1O7uaT3dMa-Ftyz0IcMVZTxi_OIL-iYnjrcY1a5cm7fLQLvqS0DlB3Vtzl19TxMHZ4AAL3i78tBSMTYxTNfPIwcpv2aM-ruMDgg"/>
+</div>
+<div class="relative z-10">
+<h4 class="font-headline-lg text-headline-lg text-primary">15,000+</h4>
+<p class="font-body-lg text-body-lg text-on-surface">Active community members reclaiming their vitality.</p>
+</div>
+</div>
+<div class="glass-card rounded-2xl p-stack-lg flex flex-col items-center justify-center text-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[48px]">star</span>
+<span class="font-headline-md text-headline-md text-on-surface">4.9/5</span>
+<p class="font-label-md text-label-md text-on-surface-variant">User Rating</p>
+</div>
+<div class="glass-card rounded-2xl p-stack-lg flex flex-col items-center justify-center text-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[48px]">verified</span>
+<span class="font-headline-md text-headline-md text-on-surface">Clinically</span>
+<p class="font-label-md text-label-md text-on-surface-variant">Developed</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-xl bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-container-margin gap-stack-md max-w-[1200px] mx-auto w-full">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md font-bold text-primary opacity-80">5BX60</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md">© 2024 5BX60. Fueling Ageless Energy.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-stack-md">
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-secondary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-secondary transition-colors duration-200" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-secondary transition-colors duration-200" href="#">Contact Us</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-secondary transition-colors duration-200" href="#">Accessibility</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+<a class="w-10 h-10 rounded-full glass-card flex items-center justify-center hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+</div>
+</footer>
+<!-- App Demo Modal -->
+<div id="app-demo-modal" class="fixed inset-0 z-[100] hidden items-center justify-center opacity-0 transition-opacity duration-300">
+    <div class="absolute inset-0 bg-background/90 backdrop-blur-sm" onclick="closeAppDemo()"></div>
+    <div class="relative z-10 flex flex-col items-center max-h-screen p-4 transform scale-95 transition-transform duration-300" id="app-demo-content">
+        <button onclick="closeAppDemo()" class="absolute -top-12 right-0 md:-right-12 text-white/70 hover:text-white transition-colors bg-white/10 hover:bg-white/20 rounded-full w-10 h-10 flex items-center justify-center backdrop-blur-sm border border-white/20 z-20">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <div class="device-mockup scale-[0.85] sm:scale-95 md:scale-100 origin-center">
+            <div class="device-notch"></div>
+            <iframe src="mobile_app.html" class="w-full h-full border-none rounded-[28px]"></iframe>
+        </div>
+    </div>
+</div>
+
+<script>
+        // App Demo Modal Logic
+        function openAppDemo() {
+            const modal = document.getElementById('app-demo-modal');
+            const content = document.getElementById('app-demo-content');
+            document.body.classList.add('modal-open');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            // Small delay to allow display:flex to apply before animating opacity
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                content.classList.remove('scale-95');
+                content.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeAppDemo() {
+            const modal = document.getElementById('app-demo-modal');
+            const content = document.getElementById('app-demo-content');
+            modal.classList.add('opacity-0');
+            content.classList.remove('scale-100');
+            content.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.remove('flex');
+                modal.classList.add('hidden');
+                document.body.classList.remove('modal-open');
+            }, 300); // Wait for transition
+        }
+
+        // Micro-interaction for buttons
+        document.querySelectorAll('button:not([onclick^="closeAppDemo"])').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.style.transform = 'scale(0.95)';
+            });
+            button.addEventListener('mouseup', () => {
+                button.style.transform = 'scale(1.05)';
+                setTimeout(() => {
+                    button.style.transform = 'scale(1)';
+                }, 150);
+            });
+        });
+
+        // Simple scroll reveal
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(card);
+        });
+    </script>
+</body></html>
